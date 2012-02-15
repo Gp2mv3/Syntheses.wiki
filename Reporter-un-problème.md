@@ -1,4 +1,4 @@
-Pour commencer, [créez vous un compte sur Github](signup).
+Pour commencer, [créez vous un compte sur Github](Créer-un-compte).
 
 Allez dans l'onglet _Issues_ ((Ctrl|Cmd) + click pour ouvrir un nouvel onglet dans votre navigateur). Vérifiez que vous êtes bien dans le sous-onglet _open issues_.
 
