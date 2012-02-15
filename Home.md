@@ -1,1 +1,1 @@
-Welcome to the Syntheses wiki!
+Bienvenue sur le Wiki de Synthèses !
