@@ -5,4 +5,5 @@ N'oubliez pas qu'il y a toujours l'[aide de github](http://help.github.com/) qui
 * [[Utilisation Rapide|Utilisation-rapide]]
 * [[Utilisation Avancée|Utilisation-Avancée]]
 * [[Reporter un problème|Reporter-un-problème]]
+* [[Contribuer|Contribuer]]
 * [[FAQ|FAQ]]
