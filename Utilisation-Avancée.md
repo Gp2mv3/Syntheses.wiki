@@ -1,0 +1,1 @@
+Pour l'utilisation avancée, il vous sera nécéssaire d'[installer git](Install%20Git) et de se [créer un compte](Créer-un-compte).
