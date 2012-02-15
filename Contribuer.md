@@ -2,7 +2,7 @@ Il est possible de contribuer à ce resitory en y ajoutant des synthèses, des c
 
 Pour cela, il faut utiliser l'[[utilisation avancée|https://github.com/Gp2mv3/Syntheses/wiki/Utilisation-Avancée]] et se [[créer un compte|Créer-un-compte]].
 
-Vous devez ensuite [[configurer git|github.http://help.github.com/set-up-git-redirect]] pour le lier à votre compte.
+Vous devez ensuite [configurer git](github.http://help.github.com/set-up-git-redirect) pour le lier à votre compte.
 
 Faites maintenant les changements désirés.
 
