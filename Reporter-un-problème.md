@@ -6,4 +6,6 @@ Vérifiez que votre problème n'a pas encore été reporter puis cliquez sur _Ne
 > Ca a planté
 ne nous avancera pas des masses...
 
+Les logs compilation par contre sont très utiles.
+
 Cliquez sur _Submit new Issue_. Le problème a maintenant été publié, restez attentif aux réponses car des précisions supplémentaires seront sans doute demandées.
