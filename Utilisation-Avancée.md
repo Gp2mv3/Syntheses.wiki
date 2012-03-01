@@ -1,4 +1,4 @@
-Pour l'utilisation avancée, il vous sera nécéssaire d'[installer git](Install%20Git).
+Pour l'utilisation avancée, il vous sera nécéssaire d'[installer git](Install%20Git) et de [configurer ssh](http://help.github.com/set-up-git-redirect).
 
 Ouvrez une [[console|Ouvrir-une-console]].
 [[Déplacez|Se-déplacer-dans-la-console]] vous là où vous voulez placer le dossier _Syntheses_ et écrivez
