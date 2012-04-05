@@ -3,7 +3,7 @@ Pour l'utilisation avancée, il vous sera nécéssaire d'[installer git](Install
 Ouvrez une [[console|Ouvrir-une-console]].
 [[Déplacez|Se-déplacer-dans-la-console]] vous là où vous voulez placer le dossier _Syntheses_ et écrivez
 
-`$ git clone git@github.com:Gp2mv3/Syntheses.git` (**Ctrl + Shift + v** pour coller dans une console).
+`$ git clone git@github.com:Gp2mv3/Syntheses.git` (**Ctrl + Shift + v** pour coller dans une console, n'écrivez pas le `$').
 
 Ca créera un dossier _Syntheses_ avec tout dedans.
 
