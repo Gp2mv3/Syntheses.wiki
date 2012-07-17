@@ -36,7 +36,7 @@ Pour cela, il faut utiliser la commande `add` de `git`. Si vous voulez ajouter `
 `$ git add fichier`
 
 Vous pouvez vérifier que ça a bien marché avec un `$ git status`.
-Quand vous êtes satisfait de ce que `$git status` dit qu'il va _commiter_, écrivez
+Quand vous êtes satisfait de ce que `$ git status` dit qu'il va _commiter_, écrivez
 
 `$ git commit -m "Un message descriptif #12"`
 
