@@ -6,7 +6,7 @@ Il est possible de contribuer à ce repository en y ajoutant des synthèses, des
 
 ## Configurer git
 
-Pour cela, il faut utiliser l' [[utilisation avancée|https://github.com/Gp2mv3/Syntheses/wiki/Utilisation-Avancée]] et se [[créer un compte|Créer-un-compte]].
+Pour cela, il faut utiliser l'[[utilisation avancée|https://github.com/Gp2mv3/Syntheses/wiki/Utilisation-Avancée]] et se [[créer un compte|Créer-un-compte]].
 
 ## Editer
 
