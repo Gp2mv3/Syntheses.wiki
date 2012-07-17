@@ -1,4 +1,8 @@
-Il est possible de contribuer à ce resitory en y ajoutant des synthèses, des corrections d'APE ou simplement en modifiant celles déjà existantes.
+Il est possible de contribuer à ce repository en y ajoutant des synthèses, des corrections d'APE ou simplement en modifiant celles déjà existantes.
+
+## Guidelines
+
+Évitez d'ajouter des _pdf_ et des images tout faites sans les sources, ce repository ne sert pas à stocker des ressources utiles mais à les _créer_ en _collaboration_.
 
 ## Configurer git
 
