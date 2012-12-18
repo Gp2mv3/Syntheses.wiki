@@ -15,8 +15,8 @@ Pour ceux qui trouve qu'il y a trop de choix, voici une sélection:
 Les explications du wiki supposent que le terminal est utilisé car c'est difficile d'expliquer sur une interface graphique et ça varie de l'une à l'autre.
 Mais il est facile de voir quoi faire sur l'interface graphique quand on voit la commande vous verez.
 
-* [[Utilisation Rapide|Utilisation-rapide]]
-* [[Utilisation Avancée|Utilisation-Avancée]]
+Les *pdf* des synthèses se trouvent [[ici|https://www.dropbox.com/sh/mglnckwio1ug5x0/BgESQh2X2a]].
+
 * [[Reporter un problème|Reporter-un-problème]]
 * [[Contribuer|Contribuer]]
 * [[FAQ|FAQ]]
