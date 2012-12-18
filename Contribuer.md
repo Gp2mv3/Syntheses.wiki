@@ -16,8 +16,6 @@ Vous pouvez utiliser les _Makefile_ de la manière suivante
 
 `$ make` Pour compiler votre fichier `.tex` en `.pdf`.
 
-`$ make release` Pour mettre votre fichier `.pdf` dans le dossier release au bon endroit.
-
 ## _Commiter_ et _pusher_
 
 Ouvrez ensuite une [[console|Ouvrir-une-console]] et [[déplacez|Se-déplacer-dans-la-console]] vous dans le dossier `Syntheses`.
