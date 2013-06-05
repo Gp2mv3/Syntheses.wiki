@@ -12,11 +12,13 @@ Pour ceux qui trouve qu'il y a trop de choix, voici une sélection:
 * GNU/Linux: Il y en a plein ! _GitG_ est pas mal :)
 * Mac OS: _GitX_ sans hésitation.
 * MS Windows: _TortoiseGIT_ est conseillé sur internet mais j'ai pas essayé. Quelqu'un peut confirmer ?
+
 Les explications du wiki supposent que le terminal est utilisé car c'est difficile d'expliquer sur une interface graphique et ça varie de l'une à l'autre.
 Mais il est facile de voir quoi faire sur l'interface graphique quand on voit la commande vous verez.
 
 Les *pdf* des synthèses se trouvent [[ici|https://www.dropbox.com/sh/mglnckwio1ug5x0/BgESQh2X2a]].
 
-* [[Reporter un problème|Reporter-un-problème]]
-* [[Contribuer|Contribuer]]
+* [[Reporter un problème ou suggérer une amélioration|Reporter-un-problème]]
+* [[Comment contribuer avec git|Contribuer]]
+* [[Status des synthèses|Status]]
 * [[FAQ|FAQ]]
