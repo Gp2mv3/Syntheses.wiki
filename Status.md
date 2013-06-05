@@ -25,6 +25,8 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 3   | methodnum     | FSAB1104 | DONE          |
 | 3   | physique      | FSAB1203 | DONE          |
 | 4   | cindy         | MECA1953 | *WIP*         |
+| 4   | EF            | MECA1120 | *WIP*         |
+| 4   | circuits      | ELEC1370 | *WIP*         |
 | 4   | coo           | SINF1225 | **TODO**      |
 | 4   | eco           | FSAB1803 | DONE          |
 | 4   | edo           | MAT1223  | DONE          |
