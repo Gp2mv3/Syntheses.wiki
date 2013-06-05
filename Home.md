@@ -18,7 +18,6 @@ Mais il est facile de voir quoi faire sur l'interface graphique quand on voit la
 
 Les *pdf* des synthèses se trouvent [[ici|https://www.dropbox.com/sh/mglnckwio1ug5x0/BgESQh2X2a]].
 
-* [[Reporter un problème ou suggérer une amélioration|Reporter-un-problème]]
 * [[Comment contribuer avec git|Contribuer]]
 * [[Status des synthèses|Status]]
 * [[FAQ|FAQ]]
