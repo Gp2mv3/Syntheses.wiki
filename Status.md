@@ -1,8 +1,8 @@
 Cette page détaille le status de chaque synthèse.
 
 * DONE signifie que la synthèse est complète. Bien entendu, elle est toujours améliorable.
-* WIP signifie "Work In Progress", ça veut dire que quelqu'un est en train de la faire. Vous êtes bien entendu invité à l'aider.
-* TODO signifie que personne n'est en train de la faire, votre aide est la bienvenue.
+* *WIP* signifie "Work In Progress", ça veut dire que quelqu'un est en train de la faire. Vous êtes bien entendu invité à l'aider.
+* **TODO** signifie que personne n'est en train de la faire, votre aide est la bienvenue.
 
 Si vous voulez vous chargez d'une synthèse,
 modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme expliqué dans le README.
@@ -17,17 +17,17 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 2   | elec          | FSAB1202 | DONE          |
 | 2   | math          | FSAB1101 | DONE          |
 | 2   | meca          | FSAB1201 | DONE          |
-| 2   | histec        | FSAB1801 | TODO          |
+| 2   | histec        | FSAB1801 | **TODO**      |
 | 2   | philo         | FSAB1802 | DONE          |
 | 3   | chimie        | FSAB1302 | DONE          |
 | 3   | info          | FSAB1402 | DONE          |
 | 3   | math          | FSAB1103 | DONE          |
 | 3   | methodnum     | FSAB1104 | DONE          |
 | 3   | physique      | FSAB1203 | DONE          |
-| 4   | cindy         | MECA1953 | WIP           |
-| 4   | coo           | SINF1225 | TODO          |
+| 4   | cindy         | MECA1953 | *WIP*         |
+| 4   | coo           | SINF1225 | **TODO**      |
 | 4   | eco           | FSAB1803 | DONE          |
 | 4   | edo           | MAT1223  | DONE          |
 | 4   | opti          | INMA1702 | DONE          |
-| 4   | os            | SINF1252 | WIP           |
+| 4   | os            | SINF1252 | *WIP*         |
 | 4   | sigsys        | FSAB1106 | DONE          |
