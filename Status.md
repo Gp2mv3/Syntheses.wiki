@@ -27,12 +27,12 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 4   | cindy         | MECA1953 | *WIP*         |
 | 4   | ef            | MECA1120 | **TODO**      |
 | 4   | circuits      | ELEC1370 | **TODO**      |
-| 4   | coo           | SINF1225 | **TODO**      |
+| 4   | coo           | SINF1225 | DONE          |
 | 4   | eco           | FSAB1803 | DONE          |
 | 4   | edo           | MAT1223  | DONE          |
 | 4   | opti          | INMA1702 | DONE          |
 | 4   | os            | SINF1252 | *WIP*         |
 | 4   | chimie orga   | MAPR1310 | DONE          |
-| 4   | phases        | MAPR1230 | TO DO         |
-| 4   | matériaux     | MAPR1805 | WIP           |
+| 4   | phases        | MAPR1230 | **TODO**      |
+| 4   | matériaux     | MAPR1805 | *WIP*         |
 | 4   | sigsys        | FSAB1106 | DONE          |
