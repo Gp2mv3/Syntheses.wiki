@@ -24,6 +24,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 3   | math          | FSAB1103 | DONE          |          |
 | 3   | methodnum     | FSAB1104 | DONE          |          |
 | 3   | physique      | FSAB1203 | DONE          |          |
+| 4   | biocell       | IEPR1004 | **TODO**      |          |
 | 4   | chimieorga    | MAPR1310 | DONE          |          |
 | 4   | cindy         | MECA1953 | *WIP*         | Nicolas Cognaux est en train de la faire |
 | 4   | circuits      | ELEC1370 | **TODO**      |          |
@@ -31,8 +32,12 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 4   | eco           | FSAB1803 | DONE          |          |
 | 4   | edo           | MAT1223  | DONE          |          |
 | 4   | ef            | MECA1120 | **TODO**      |          |
+| 4   | gbio          | FSAB1225 | **TODO**      |          |
+| 4   | geologie      | AUCE1171 | **TODO**      |          |
 | 4   | materiaux     | MAPR1805 | *WIP*         | Il y a une synthèse pour la partie III à traduire en LaTeX |
+| 4   | matstruct     | AUCE1030 | **TODO**      |          |
 | 4   | opti          | INMA1702 | DONE          |          |
 | 4   | os            | SINF1252 | *WIP*         | Benoît Legat a fait une partie sur le language C |
 | 4   | phases        | MAPR1230 | **TODO**      |          |
 | 4   | sigsys        | FSAB1106 | DONE          |          |
+| 4   | vivant        | FSAB1221 | **TODO**      |          |
