@@ -26,7 +26,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 3   | physique      | FSAB1203 | DONE          |          |
 | 4   | biocell       | IEPR1004 | **TODO**      |          |
 | 4   | chimieorga    | MAPR1310 | DONE          |          |
-| 4   | cindy         | MECA1953 | *WIP*         | Nicolas Cognaux va faire un recueil de formules (actuellement sur la drop écrite à la main)|
+| 4   | cindy         | MECA1953 | DONE          |          |
 | 4   | circuits      | ELEC1370 | **TODO**      |          |
 | 4   | coo           | SINF1225 | DONE          |          |
 | 4   | eco           | FSAB1803 | DONE          |          |
