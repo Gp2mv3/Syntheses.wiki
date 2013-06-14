@@ -18,7 +18,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 2   | math          | FSAB1101 | DONE          |          |
 | 2   | meca          | FSAB1201 | DONE          |          |
 | 2   | histec        | FSAB1801 | **TODO**      |          |
-| 2   | philo         | FSAB1802 | DONE          |          |
+| 2   | philo         | FSAB1802 | *WIP*         | La synthèse doit être mise à jour pour 2013 |
 | 3   | chimie        | FSAB1302 | DONE          |          |
 | 3   | info          | FSAB1402 | DONE          |          |
 | 3   | math          | FSAB1103 | DONE          |          |
@@ -37,7 +37,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 4   | materiaux     | MAPR1805 | *WIP*         | Il y a une synthèse pour la partie III à traduire en LaTeX |
 | 4   | matstruct     | AUCE1030 | **TODO**      |          |
 | 4   | opti          | INMA1702 | DONE          |          |
-| 4   | os            | SINF1252 | *WIP*         | Benoît Legat a fait une partie sur le language C |
+| 4   | os            | SINF1252 | *WIP*         | La synthèse doit être raccourcie |
 | 4   | phases        | MAPR1230 | **TODO**      |          |
 | 4   | sigsys        | FSAB1106 | DONE          |          |
 | 4   | vivant        | FSAB1221 | **TODO**      |          |
