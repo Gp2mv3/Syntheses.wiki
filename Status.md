@@ -34,7 +34,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 4   | ef            | MECA1120 | **TODO**      |          |
 | 4   | gbio          | FSAB1225 | **TODO**      |          |
 | 4   | geologie      | AUCE1171 | **TODO**      |          |
-| 4   | materiaux     | MAPR1805 | *WIP*         | Il y a une synthèse pour la partie III à traduire en LaTeX |
+| 4   | materiaux     | MAPR1805 | **TODO**      |          |
 | 4   | matstruct     | AUCE1030 | **TODO**      |          |
 | 4   | opti          | INMA1702 | DONE          |          |
 | 4   | os            | SINF1252 | *WIP*         | La synthèse doit être raccourcie |
