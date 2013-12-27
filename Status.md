@@ -41,3 +41,9 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 4   | phases        | MAPR1230 | **TODO**      |          |
 | 4   | sigsys        | FSAB1106 | DONE          |          |
 | 4   | vivant        | FSAB1221 | **TODO**      |          |
+| 5   | algo          | SINF1121 | **TODO**      |          |
+| 5   | an            | INMA1170 | **TODO**      |          |
+| 5   | graphe        | INMA1691 | **TODO**      |          |
+| 5   | mmc           | MECA1901 | DONE          |          |
+| 5   | os            | INGI1131 | DONE          |          |
+| 5   | stat          | FSAB1105 | DONE          |          |
