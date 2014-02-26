@@ -13,7 +13,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 1   | info          | FSAB1401 | DONE          |          |
 | 1   | math          | FSAB1101 | DONE          |          |
 | 1   | meca          | FSAB1201 | DONE          |          |
-| 2   | chimie        | FSAB1301 | DONE          |          |
+| 2   | chimie        | FSAB1301 | WIP           | A mettre à jour (nouveau prof) |
 | 2   | elec          | FSAB1202 | DONE          |          |
 | 2   | math          | FSAB1101 | DONE          |          |
 | 2   | meca          | FSAB1201 | DONE          |          |
