@@ -45,5 +45,6 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 5   | an            | INMA1170 | **TODO**      |          |
 | 5   | graphe        | INMA1691 | **TODO**      |          |
 | 5   | mmc           | MECA1901 | DONE          |          |
-| 5   | os            | INGI1131 | DONE          |          |
+| 5   | os            | INGI1113 | DONE          |          |
 | 5   | stat          | FSAB1105 | DONE          |          |
+| 6   | oz            | INGI1131 | *WIP*         |          |
