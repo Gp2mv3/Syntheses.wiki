@@ -13,7 +13,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 1   | info          | FSAB1401 | DONE          |          |
 | 1   | math          | FSAB1101 | DONE          |          |
 | 1   | meca          | FSAB1201 | DONE          |          |
-| 2   | chimie        | FSAB1301 | *WIP*         | A mettre à jour (nouveau prof) |
+| 2   | chimie        | FSAB1301 | DONE          |          |
 | 2   | elec          | FSAB1202 | DONE          |          |
 | 2   | math          | FSAB1101 | DONE          |          |
 | 2   | meca          | FSAB1201 | DONE          |          |
@@ -47,7 +47,8 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 5   | mmc           | MECA1901 | DONE          |          |
 | 5   | os            | INGI1113 | DONE          |          |
 | 5   | stat          | FSAB1105 | DONE          |          |
-| 6   | ca            | INMA1315 | *WIP*         |          |
+| 6   | autolin       | INMA1510 | DONE          |          |
+| 6   | ca            | INMA1315 | DONE          |          |
 | 6   | calcu         | INGI1123 | *WIP*         | Elle est [ici](https://github.com/FHachez/SyntheseQ6) |
 | 6   | oz            | INGI1131 | *WIP*         |          |
-| 6   | prostoch      | INMA1731 | **TODO**      |          |
+| 6   | prostoch      | INMA1731 | DONE          |          |
