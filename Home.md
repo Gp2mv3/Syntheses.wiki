@@ -11,7 +11,7 @@ Il y a de nombreuses alternatives comme on peut voir [ici](https://git.wiki.kern
 Pour ceux qui trouve qu'il y a trop de choix, voici une sélection:
 * GNU/Linux: Il y en a plein ! _GitG_ est pas mal :)
 * Mac OS: _GitX_ sans hésitation.
-* MS Windows: _TortoiseGIT_ est conseillé sur internet mais j'ai pas essayé. Quelqu'un peut confirmer ?
+* MS Windows: _SourceTree_ se défend plutôt bien ;)
 
 Les explications du wiki supposent que le terminal est utilisé car c'est difficile d'expliquer sur une interface graphique et ça varie de l'une à l'autre.
 Mais il est facile de voir quoi faire sur l'interface graphique quand on voit la commande vous verez.
