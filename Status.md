@@ -29,7 +29,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 4   | cindy         | MECA1953 | DONE          |          |
 | 4   | circuits      | ELEC1370 | **TODO**      |          |
 | 4   | coo           | SINF1225 | DONE          |          |
-| 4   | eco           | FSAB1803 | DONE          |          |
+| 4   | eco           | FSAB1803 | DONE          | Reste à faire : VAN, risques, etc |
 | 4   | edo           | MAT1223  | DONE          |          |
 | 4   | ef            | MECA1120 | **TODO**      |          |
 | 4   | gbio          | FSAB1225 | **TODO**      |          |
