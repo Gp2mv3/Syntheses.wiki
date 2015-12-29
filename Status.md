@@ -44,7 +44,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 5   | algo          | SINF1121 | WIP           |          |
 | 5   | circuit       | ELEC1530 | **TODO**      |          |
 | 5   | dispo         | ELEC1330 | **TODO**      |          |
-| 5   | magnétisme    | ELEC1350 | **TODO**      |          |
+| 5   | magnétisme    | ELEC1350 | WIP           |          |
 | 5   | an            | INMA1170 | **TODO**      |          |
 | 5   | graphe        | INMA1691 | **TODO**      |          |
 | 5   | mmc           | MECA1901 | DONE          |          |
