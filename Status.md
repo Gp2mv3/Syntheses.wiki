@@ -52,6 +52,6 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 5   | stat          | FSAB1105 | DONE          |          |
 | 6   | autolin       | INMA1510 | DONE          |          |
 | 6   | ca            | INMA1315 | DONE          |          |
-| 6   | calcu         | INGI1123 | *WIP*         | Elle est [ici](https://github.com/FHachez/SyntheseQ6) |
+| 6   | calcu         | INGI1123 | DONE          |          |
 | 6   | oz            | INGI1131 | *WIP*         |          |
 | 6   | prostoch      | INMA1731 | DONE          |          |
