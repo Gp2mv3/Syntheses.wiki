@@ -55,4 +55,4 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 6   | calcu         | INGI1123 | DONE          |          |
 | 6   | oz            | INGI1131 | *WIP*         |          |
 | 6   | prostoch      | INMA1731 | DONE          |          |
-| 6   | convertisseurs| ELEC1310 | *wIP*         |          |
+| 6   | convertisseurs| ELEC1310 | *WIP*         |          |
