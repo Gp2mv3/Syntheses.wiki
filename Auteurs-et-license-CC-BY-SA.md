@@ -1,0 +1,70 @@
+Cette liste reprend toutes les personnes ayant participé à la rédaction du contenu de ce dépot.
+Le but est d'obtenir l'accord du plus de monde possible pour passer le contenu sous license [CC-BY-SA](http://creativecommons.org/licenses/by-sa/4.0/).
+Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. (Dans le markdown, changer `- [ ] Ano Nyme` en `- [x] Ano Nyme`)
+
+- [ ] Adrien Couplet
+- [ ] Albert de Jamblinne
+- [ ] Alex Vermeylen
+- [ ] Aloïs Paulus
+- [ ] Antoine Leeman
+- [ ] Antoine Legat
+- [x] Antoine Paris
+- [ ] Antoine Walsdorff
+- [ ] Arnaud Schils
+- [ ] Aymeric De Cocq
+- [ ] Benjamin de Wergifosse
+- [ ] Benoît Baufays
+- [x] Benoit Legat
+- [ ] Charles Momin
+- [ ] Cyril de Vogelaere
+- [ ] Damien Hoedenaeken
+- [ ] Damien Mercier
+- [ ] Destrée Maxime
+- [ ] Eddy Ndizera
+- [ ] Floran Hachez
+- [x] Florian Thuin
+- [ ] François Robinet
+- [x] Gaëtan Cassiers
+- [ ] Geoffroy Jacquet
+- [ ] Gorby Nicolas Ndonda Kabasele
+- [ ] Guillaume Derval
+- [ ] Guillaume Francois
+- [ ] Gusbin Quentin
+- [ ] Hélène Verhaeghe
+- [ ] Héloïse Delvaux
+- [ ] Jean Herman
+- [ ] Jean-Sébastien Deneil
+- [ ] Julien Bergiers
+- [ ] Julien Colmonts
+- [ ] Julien Henricot
+- [ ] Julien Vaes
+- [ ] Kabasele Ndonda Gorby Nicolas
+- [ ] Laurent Opsomer
+- [ ] Léa Paulus
+- [ ] Lena Peschke
+- [ ] Léonard Julémont
+- [ ] Leopold Cambier
+- [ ] Lionel Nobel
+- [ ] Lucas Nyssens
+- [ ] Lucie Mortiaux
+- [ ] Martin Lefebvre
+- [ ] Mattéo Couplet
+- [ ] Matthieu Baerts
+- [ ] Maxime De Mol
+- [ ] Mélanie Sedda
+- [ ] Nicolas Cognaux
+- [ ] Nicolas Houtain
+- [ ] Nicolas Kabasele
+- [ ] Nicolas Van der Noot
+- [ ] Nicolas Vrielynck
+- [ ] Philippe Greiner
+- [ ] Philippe Verbist
+- [ ] Pierre Bouilliez
+- [ ] Quentin Cappart
+- [ ] Sylvain Ramelot
+- [ ] Syméon Malengreau
+- [ ] Tanguy De Bels
+- [ ] Thibault Gérondal
+- [ ] Thomas Haine
+- [ ] Vincent Schellekens
+- [ ] Yannick Tivisse
