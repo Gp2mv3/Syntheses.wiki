@@ -56,7 +56,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Nicolas Houtain
 - [ ] Nicolas Kabasele
 - [ ] Nicolas Van der Noot
-- [ ] Nicolas Vrielynck
+- [x] Nicolas Vrielynck
 - [ ] Philippe Greiner
 - [ ] Philippe Verbist
 - [ ] Pierre Bouilliez
