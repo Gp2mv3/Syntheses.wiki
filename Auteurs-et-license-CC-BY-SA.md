@@ -26,7 +26,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] François Robinet
 - [x] Gaëtan Cassiers
 - [ ] Geoffroy Jacquet
-- [ ] Gorby Nicolas Ndonda Kabasele
+- [x] Gorby Nicolas Ndonda Kabasele
 - [ ] Guillaume Derval
 - [ ] Guillaume Francois
 - [x] Gusbin Quentin
