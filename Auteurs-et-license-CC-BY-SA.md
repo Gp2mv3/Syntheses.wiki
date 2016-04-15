@@ -63,7 +63,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Quentin Cappart
 - [ ] Sylvain Ramelot
 - [ ] Syméon Malengreau
-- [ ] Tanguy De Bels
+- [x] Tanguy De Bels
 - [x] Thibault Gérondal
 - [ ] Thomas Haine
 - [ ] Vincent Schellekens
