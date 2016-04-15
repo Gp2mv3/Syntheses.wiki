@@ -29,7 +29,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Gorby Nicolas Ndonda Kabasele
 - [ ] Guillaume Derval
 - [ ] Guillaume Francois
-- [ ] Gusbin Quentin
+- [x] Gusbin Quentin
 - [ ] Hélène Verhaeghe
 - [ ] Héloïse Delvaux
 - [ ] Jean Herman
