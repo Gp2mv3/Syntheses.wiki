@@ -11,7 +11,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [x] Antoine Paris
 - [ ] Antoine Walsdorff
 - [ ] Arnaud Schils
-- [ ] Aymeric De Cocq
+- [x] Aymeric De Cocq
 - [ ] Benjamin de Wergifosse
 - [ ] Benoît Baufays
 - [x] Benoit Legat
