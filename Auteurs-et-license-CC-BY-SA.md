@@ -64,7 +64,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Sylvain Ramelot
 - [ ] Syméon Malengreau
 - [ ] Tanguy De Bels
-- [ ] Thibault Gérondal
+- [x] Thibault Gérondal
 - [ ] Thomas Haine
 - [ ] Vincent Schellekens
 - [ ] Yannick Tivisse
