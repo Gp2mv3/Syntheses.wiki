@@ -38,7 +38,6 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Julien Colmonts
 - [ ] Julien Henricot
 - [ ] Julien Vaes
-- [ ] Kabasele Ndonda Gorby Nicolas
 - [ ] Laurent Opsomer
 - [ ] Léa Paulus
 - [ ] Lena Peschke
@@ -54,7 +53,6 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Mélanie Sedda
 - [ ] Nicolas Cognaux
 - [ ] Nicolas Houtain
-- [ ] Nicolas Kabasele
 - [ ] Nicolas Van der Noot
 - [x] Nicolas Vrielynck
 - [ ] Philippe Greiner
