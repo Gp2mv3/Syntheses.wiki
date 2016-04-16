@@ -47,7 +47,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Lucas Nyssens
 - [ ] Lucie Mortiaux
 - [ ] Martin Lefebvre
-- [ ] Mattéo Couplet
+- [x] Mattéo Couplet
 - [ ] Matthieu Baerts
 - [ ] Maxime De Mol
 - [ ] Mélanie Sedda
