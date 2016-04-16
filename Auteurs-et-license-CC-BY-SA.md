@@ -21,7 +21,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Damien Mercier
 - [ ] Destrée Maxime
 - [ ] Eddy Ndizera
-- [ ] Floran Hachez
+- [x] Floran Hachez
 - [x] Florian Thuin
 - [ ] François Robinet
 - [x] Gaëtan Cassiers
