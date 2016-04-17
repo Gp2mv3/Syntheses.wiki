@@ -56,7 +56,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Nicolas Van der Noot
 - [x] Nicolas Vrielynck
 - [ ] Philippe Greiner
-- [ ] Philippe Verbist
+- [x] Philippe Verbist
 - [ ] Pierre Bouilliez
 - [ ] Quentin Cappart
 - [ ] Sylvain Ramelot
