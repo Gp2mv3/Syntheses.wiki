@@ -15,7 +15,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Benjamin de Wergifosse
 - [ ] Benoît Baufays
 - [x] Benoit Legat
-- [ ] Charles Momin
+- [X] Charles Momin
 - [ ] Cyril de Vogelaere
 - [ ] Damien Hoedenaeken
 - [ ] Damien Mercier
