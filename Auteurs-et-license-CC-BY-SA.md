@@ -7,7 +7,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Alex Vermeylen
 - [ ] Aloïs Paulus
 - [ ] Antoine Leeman
-- [ ] Antoine Legat
+- [x] Antoine Legat
 - [x] Antoine Paris
 - [ ] Antoine Walsdorff
 - [ ] Arnaud Schils
