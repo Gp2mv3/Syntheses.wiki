@@ -18,7 +18,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 2   | math          | FSAB1101 | DONE          |          |
 | 2   | meca          | FSAB1201 | DONE          |          |
 | 2   | histec        | FSAB1801 | **TODO**      |          |
-| 2   | philo         | FSAB1802 | *WIP*         | La synthèse doit être mise à jour pour 2013 |
+| 2   | philo         | FSAB1802 | *WIP*         | Mise à jour en cours ; ETA blocus juin 2016 |
 | 3   | chimie        | FSAB1302 | DONE          |          |
 | 3   | info          | FSAB1402 | DONE          |          |
 | 3   | math          | FSAB1103 | DONE          |          |
