@@ -19,6 +19,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Cyril de Vogelaere
 - [ ] Damien Hoedenaeken
 - [ ] Damien Mercier
+- [ ] David Laterre
 - [ ] Destrée Maxime
 - [ ] Eddy Ndizera
 - [x] Floran Hachez
@@ -38,6 +39,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Julien Colmonts
 - [ ] Julien Henricot
 - [ ] Julien Vaes
+- [ ] Kévin Stassen
 - [ ] Laurent Opsomer
 - [ ] Léa Paulus
 - [ ] Lena Peschke
