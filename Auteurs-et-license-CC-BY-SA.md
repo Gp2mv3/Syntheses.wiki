@@ -34,6 +34,7 @@ Si vous êtes d'accord pour ce changement, cochez la case en face de votre nom. 
 - [ ] Hélène Verhaeghe
 - [ ] Héloïse Delvaux
 - [ ] Jean Herman
+- [x] Jean-Martin Vlaeminck
 - [ ] Jean-Sébastien Deneil
 - [ ] Julien Bergiers
 - [ ] Julien Colmonts
