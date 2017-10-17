@@ -18,7 +18,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 2   | math          | FSAB1101 | DONE          |          |
 | 2   | meca          | FSAB1201 | DONE          |          |
 | 2   | histec        | FSAB1801 | **TODO**      |          |
-| 2   | philo         | FSAB1802 | *WIP*         | Mise à jour en cours ; ETA blocus juin 2016 |
+| 2   | philo         | FSAB1802 | DONE          |          |
 | 3   | chimie        | FSAB1302 | DONE          |          |
 | 3   | info          | FSAB1402 | DONE          |          |
 | 3   | math          | FSAB1103 | DONE          |          |
@@ -50,6 +50,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 5   | mmc           | MECA1901 | DONE          |          |
 | 5   | os            | INGI1113 | DONE          |          |
 | 5   | stat          | FSAB1105 | DONE          |          |
+| 5   | thermo        | MECA1855 | *WIP*         |          |
 | 6   | autolin       | INMA1510 | DONE          |          |
 | 6   | ca            | INMA1315 | DONE          |          |
 | 6   | calcu         | INGI1123 | DONE          |          |
