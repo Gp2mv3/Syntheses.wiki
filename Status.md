@@ -41,7 +41,9 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 4   | phases        | MAPR1230 | **TODO**      |          |
 | 4   | sigsys        | FSAB1106 | DONE          |          |
 | 4   | vivant        | FSAB1221 | **TODO**      |          |
+| 5   | network       | INGI1341 | DONE          | Mélange d'anglais et de français, à corriger |
 | 5   | algo          | SINF1121 | WIP           |          |
+| 5   | logique       | INGI1101 | WIP, planned  | Rédaction prévue ce quadri-ci. |
 | 5   | circuit       | ELEC1530 | **TODO**      |          |
 | 5   | dispo         | ELEC1330 | **TODO**      |          |
 | 5   | magnétisme    | ELEC1350 | WIP           |          |
