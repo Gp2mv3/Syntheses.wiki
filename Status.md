@@ -27,7 +27,7 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 4   | biocell       | IEPR1004 | **TODO**      |          |
 | 4   | chimieorga    | MAPR1310 | DONE          |          |
 | 4   | cindy         | MECA1953 | DONE          |          |
-| 4   | circuits      | ELEC1370 | **TODO**      |          |
+| 4   | circuits      | ELEC1370 | DONE          |          |
 | 4   | coo           | SINF1225 | DONE          |          |
 | 4   | eco           | FSAB1803 | DONE          | Reste à faire : VAN, risques, etc |
 | 4   | edo           | MAT1223  | DONE          |          |
@@ -47,15 +47,15 @@ modifiez le TODO en WIP et ajoutez votre nom dans le `.tex` correspondant comme 
 | 5   | circuit       | ELEC1530 | **TODO**      |          |
 | 5   | dispo         | ELEC1330 | **TODO**      |          |
 | 5   | magnétisme    | ELEC1350 | WIP           |          |
-| 5   | an            | INMA1170 | **TODO**      |          |
+| 5   | ananum        | INMA1170 | **TODO**      |          |
 | 5   | graphe        | INMA1691 | **TODO**      |          |
 | 5   | mmc           | MECA1901 | DONE          |          |
 | 5   | os            | INGI1113 | DONE          |          |
 | 5   | stat          | FSAB1105 | DONE          |          |
 | 5   | thermo        | MECA1855 | *WIP*         |          |
 | 6   | autolin       | INMA1510 | DONE          |          |
-| 6   | ca            | INMA1315 | DONE          |          |
+| 6   | complanal     | INMA1315 | DONE          |          |
 | 6   | calcu         | INGI1123 | DONE          |          |
 | 6   | oz            | INGI1131 | *WIP*         |          |
 | 6   | prostoch      | INMA1731 | DONE          |          |
-| 6   | convertisseurs| ELEC1310 | *WIP*         |          |
+| 6   | conv          | ELEC1310 | *WIP*         |          |
