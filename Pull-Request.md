@@ -1,4 +1,4 @@
-Toute la démarche est expliqué dans le [[wiki de github|http://help.github.com/send-pull-requests/]].
+Toute la démarche est expliqué dans le [[wiki de github|https://help.github.com/articles/about-pull-requests/]].
 
 Voici ce qu'il faut faire.
 
