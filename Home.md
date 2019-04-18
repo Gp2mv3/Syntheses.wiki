@@ -13,7 +13,7 @@ Pour ceux qui trouvent qu'il y a trop de choix, voici une sélection:
 * MS Windows: _SourceTree_ se défend plutôt bien ;)
 
 Les explications du wiki supposent que le terminal est utilisé car c'est difficile d'expliquer sur une interface graphique et ça varie de l'une à l'autre.
-Mais il est facile de voir quoi faire sur l'interface graphique quand on voit la commande vous verez.
+Mais il est facile de voir quoi faire sur l'interface graphique quand on voit la commande vous verrez.
 
 Les *pdf* des synthèses se trouvent [[ici|https://uclouvain-my.sharepoint.com/:f:/g/personal/mbraquet_oasis_uclouvain_be/EsZVP62vNgpHgo02HE7RMx8BkQdOgtVrPLe70BSTUoOfqQ]].
 
