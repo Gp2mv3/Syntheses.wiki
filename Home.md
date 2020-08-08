@@ -10,7 +10,7 @@ Il y a de nombreuses alternatives comme on peut voir [ici](https://git.wiki.kern
 Pour ceux qui trouvent qu'il y a trop de choix, voici une sélection:
 * GNU/Linux: Il y en a plein ! _GitG_ est pas mal :)
 * Mac OS: _GitX_ sans hésitation.
-* MS Windows: _SourceTree_ se défend plutôt bien ;)
+* MS Windows: _SourceTree_ se défend plutôt bien ;) et [_GitHub Desktop_](https://desktop.github.com/) est très facile à prendre en main pour les débutants avec GitHub
 
 Les explications du wiki supposent que le terminal est utilisé car c'est difficile d'expliquer sur une interface graphique et ça varie de l'une à l'autre.
 Mais il est facile de voir quoi faire sur l'interface graphique quand on voit la commande vous verrez.
